@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <!-- active-stage -->
+      <div class="form-stage">
+        <div class="intro">
+          <img src="/svgs/logo-full.svg " alt="logo" />
+          <h1>Your Journey to Coding Conf 2025 Starts Here!</h1>
+          <p>Secure your spot at next year's biggest coding conference.</p>
+        </div>
+        <div class="form">
+          <form>
+            <label>Upload Avatar</label>
+            <div class="box">
+              <input type="file" id="Avatar" hidden required />
+              <img
+                src="/svgs/icon-upload.svg"
+                alt="upload-icon"
+                class="upload-icon"
+              />
+              <label class="Upload-label" for="Avatar"
+                >Drag and drop or click to upload</label
+              >
+
+              <!-- preview state -->
+              <div class="previewArea">
+                <div class="img">
+                  <img src="" alt="Avatar" id="preview-img" />
+                </div>
+                <div class="preview-buttons">
+                  <button class="remove-btn" type="button">Remove Image</button>
+                  <button class="change-btn" type="button">Change Image</button>
+                </div>
+              </div>
+            </div>
+            <p class="upload-error">
+              File is too large! please upload a photo under 500KB.
+            </p>
+
+            <div class="nameInput">
+              <label>Full Name</label>
+              <input
+                type="text"
+                id="nameInput"
+                placeholder="Your Full Name.."
+                required
+              />
+            </div>
+            <div class="emailInput">
+              <label>Email Address</label>
+
+              <input id="email" type="email" placeholder="example@email.com" />
+              <p class="email-error">Please enter a valid email address.</p>
+            </div>
+
+            <div class="githubUsernameInput">
+              <label>GitHub Username</label>
+              <input
+                type="text"
+                placeholder="yourusername"
+                id="github-userName"
+                required
+              />
+            </div>
+            <button type="submit" class="submit-btn">Generate My Ticket</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- ticket-generated state -->
+
+      <div class="success-state hidden">
+        <div class="intro">
+          <img src="/svgs/logo-full.svg" alt="logo" />
+          <h1>
+            Congrats, <span id="Username">Jonatan Kristof!</span> Your ticket is
+            ready.
+          </h1>
+          <p>
+            We've emailed your ticket to
+            <span id="user-email">jonatan@email.com </span> and will send
+            updates in the run up to the event.
+          </p>
+        </div>
+
+        <div class="ticket">
+          <div class="ticket-left">
+            <div class="ticket-info">
+              <div class="logo">
+                <img src="/svgs/logo-mark.svg" alt="logo mark" />
+                <h1>Coding Conf</h1>
+              </div>
+              <div class="date">Oct 16, 2025 / Austin, TX</div>
+            </div>
+            <div class="user-data">
+              <div class="img">
+                <img
+                  id="user-avatar"
+                  src="https://placehold.co/60"
+                  alt="User Avatar"
+                />
+              </div>
+              <div class="profile-info">
+                <h3 id="ticket-name">Jonatan Kristof</h3>
+                <div class="github-data">
+                  <img src="/svgs/icon-github.svg" alt="github icon" />
+                  <p class="user-github">@jonatankristof0101</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="ticket-right">
+            <h3 class="ticket-number">#00000</h3>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
