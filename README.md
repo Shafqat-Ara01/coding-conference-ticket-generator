@@ -21,8 +21,8 @@ A sleek and interactive web app that lets users generate their own **Coding Conf
 - **CSS3** — Custom design, layout, and animations  
 - **JavaScript (Vanilla)** — DOM manipulation, validation, and interactivity
 
-![Form Preview]("https://github.com/user-attachments/assets/b2e79117-377e-4bcb-8853-df48ff197643")
+![Form Preview](https://github.com/user-attachments/assets/b2e79117-377e-4bcb-8853-df48ff197643)
 
-![Ticket Preview]("https://github.com/user-attachments/assets/06660685-1574-47cf-93eb-1156a8b12e13")
+![Ticket Preview](https://github.com/user-attachments/assets/06660685-1574-47cf-93eb-1156a8b12e13)
 
 
